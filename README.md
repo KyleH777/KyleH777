@@ -1,4 +1,4 @@
-## 🛠️ Technical Arsenal
+##  Technical Arsenal
 
 | Category | Tools & Technologies |
 | :--- | :--- |
@@ -10,7 +10,7 @@
 
 ---
 
-## 🧬 Project & Skills Matrix
+##  Project & Skills Matrix
 *Mapping my technical stack to real-world implementations.*
 
 | Project | Primary Skill | Secondary Skills | Engineering Focus |
@@ -25,7 +25,7 @@
 
 ---
 
-## 🤖 Full transparency — I use AI as a tool to help me build and learn. I believe AI is the future of development: a powerful assistant that amplifies productivity and creativity. I'm not hiding it, I'm embracing it. The goal is to use it as a tool to help us learn and create — not a crutch.
+## Full transparency: I use AI as a tool to help me build and learn. I believe AI is the future of development: a powerful assistant that amplifies productivity and creativity. I'm not hiding it, I'm embracing it. The goal is to use it as a tool to help us learn and create — not a crutch.
 
 
 ## AI/ML Portfolio App: https://harry918-ai-portfolio-app.hf.space (Private IPO Keys, ask to use)
